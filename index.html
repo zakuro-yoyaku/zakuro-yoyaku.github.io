@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>年末すき焼き・しゃぶしゃぶ肉 ご予約｜奈良きみや 別邸柘榴</title>
+<meta name="description" content="奈良きみや 生駒本店の大将が毎年お世話になったお客様へ用意する年末のお肉。すき焼き・しゃぶしゃぶ用 黒毛和牛1kg 12,800円（税込）、限定100セット。">
+<meta property="og:title" content="大将の年末すき焼き・しゃぶ肉｜奈良きみや 別邸柘榴">
+<meta property="og:description" content="すき焼き・しゃぶしゃぶ用 1kg 12,800円（税込）限定100セット。ご予約は12月15日まで。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700&family=Noto+Serif+JP:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--ground:#141111;--gold:#C9AE72;--red:#E60013;--text:#EFE8DC;--sub:#B9B0A2;--line:rgba(201,174,114,.35)}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--ground);color:var(--text);font-family:'Noto Serif JP',serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:560px;margin:0 auto;padding:0 22px 64px}
+.hero{position:relative;height:340px;margin:0 -22px;overflow:hidden;background:#1c1717}
+.hero img.bg{width:100%;height:100%;object-fit:cover;display:block}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(20,17,17,.15) 40%,var(--ground) 100%)}
+.hero img.logo{position:absolute;top:20px;left:22px;width:76px;z-index:1}
+.mincho{font-family:'Shippori Mincho B1',serif}
+.kicker{color:var(--red);font-weight:700;letter-spacing:.4em;font-size:14px;margin:4px 0 10px}
+h1{font-family:'Shippori Mincho B1',serif;font-weight:700;font-size:clamp(18px,5.4vw,25px);line-height:1.6;letter-spacing:.03em;margin:0;white-space:nowrap}
+.price{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:10px;margin:14px 0 4px}.price b{white-space:nowrap}
+.price b{font-family:'Shippori Mincho B1',serif;font-size:32px;color:var(--gold);font-weight:700;letter-spacing:.03em}
+.price span{font-size:13px;color:var(--sub)}
+.story{font-size:13.5px;line-height:1.95;color:#CFC6B8;margin:14px 0 0}
+.facts{margin:18px 0 0;padding:14px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:13px;line-height:1.9;color:#CFC6B8}
+.facts em{font-style:normal;color:var(--gold);display:inline-block;min-width:6.5em}
+.remain{margin:20px 0 4px;font-family:'Shippori Mincho B1',serif;font-size:15px;letter-spacing:.08em}
+.remain b{color:var(--gold);font-size:22px;margin:0 2px}
+h2{font-family:'Shippori Mincho B1',serif;font-size:18px;letter-spacing:.14em;margin:34px 0 6px;color:#fff;font-weight:700}
+label{display:block;font-size:13px;color:var(--sub);margin:16px 0 6px;letter-spacing:.04em}
+label .req{color:var(--gold);font-size:11px;margin-left:6px}
+input,select,textarea{width:100%;background:#1E1A1A;border:1px solid #3A3333;color:var(--text);border-radius:2px;padding:12px;font-size:16px;font-family:inherit;outline:none;-webkit-appearance:none;appearance:none}
+input:focus,select:focus,textarea:focus{border-color:var(--gold)}
+select{background-image:linear-gradient(45deg,transparent 50%,var(--gold) 50%),linear-gradient(135deg,var(--gold) 50%,transparent 50%);background-position:calc(100% - 18px) 50%,calc(100% - 13px) 50%;background-size:5px 5px;background-repeat:no-repeat}
+.choices{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.choices.three{grid-template-columns:1fr 1fr 1fr}
+.choice{border:1px solid #3A3333;padding:14px 10px;text-align:center;cursor:pointer;font-size:14px;line-height:1.5;background:#1E1A1A;user-select:none}
+.choice small{display:block;color:var(--sub);font-size:11px;margin-top:2px}
+.choice.on{border-color:var(--gold);color:#fff;background:#251F1C}
+.hide{display:none}
+.note{font-size:12px;color:var(--sub);line-height:1.8;margin-top:8px}
+.sum{margin-top:26px;padding:16px;border:1px solid var(--line);font-size:14px;line-height:2}
+.sum .row{display:flex;justify-content:space-between}
+.sum .total{font-family:'Shippori Mincho B1',serif;font-size:22px;color:var(--gold);border-top:1px solid var(--line);margin-top:6px;padding-top:6px}
+button{width:100%;margin-top:24px;padding:17px;background:var(--gold);color:#141111;border:0;font-family:'Shippori Mincho B1',serif;font-size:17px;font-weight:700;letter-spacing:.3em;cursor:pointer;border-radius:2px}
+button:disabled{opacity:.5}
+.error{color:#FF8A8A;font-size:13px;margin-top:14px;line-height:1.7}
+.closed,.done{text-align:center;padding:40px 0 10px}
+.done h2{margin-top:0}
+.done .id{font-family:'Shippori Mincho B1',serif;font-size:30px;color:var(--gold);letter-spacing:.1em;margin:10px 0 16px}
+.done p{font-size:14px;line-height:2;color:#CFC6B8}
+.foot{margin-top:40px;font-size:12px;color:#8E867A;text-align:center;line-height:1.9}
+.hp{position:absolute;left:-9999px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hero">
+    <img class="bg" id="heroImg" src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt="すき焼き・しゃぶしゃぶ用のお肉">
+    <img class="logo" id="logoImg" src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt="奈良きみや 別邸柘榴">
+  </div>
+
+  <div class="kicker">予約販売</div>
+  <h1>大将の年末すき焼き・しゃぶ肉<br>今年は奈良きみや 別邸柘榴でも</h1>
+  <div class="price"><b>12,800円</b><span>（税込）／ すき焼き・しゃぶしゃぶ用 1kg</span></div>
+  <p class="story">一年の締めくくりに、お世話になったお客様へ感謝を込めて。年越しとお正月を美味しいお肉で迎えてほしい――そんな、奈良きみや 生駒本店の大将の想いから毎年続けてきたサービスです。</p>
+  <div class="facts">
+    <div><em>ご予約締切</em>12月15日（限定100セット・無くなり次第終了）</div>
+    <div><em>店頭お渡し</em>12月24日〜29日（営業時間内）</div>
+    <div><em>クール便</em>社用の方向け・冷凍　12月21日〜30日（送料別途）</div>
+    <div><em>お支払い</em>店頭（現金・カード）またはお振込み</div>
+  </div>
+
+  <div id="loading" class="remain">読み込み中…</div>
+
+  <div id="closed" class="closed hide">
+    <h2>ご予約の受付は終了しました</h2>
+    <p class="story">たくさんのご予約、誠にありがとうございました。<br>お問い合わせはお電話でお願いいたします。</p>
+  </div>
+
+  <form id="form" class="hide" onsubmit="return send(event)">
+    <div class="remain">残り <b id="remain">-</b> セット</div>
+
+    <h2>ご予約内容</h2>
+    <label>セット数<span class="req">必須</span></label>
+    <select name="sets" id="sets" onchange="update()"></select>
+
+    <label>お受け取り方法<span class="req">必須</span></label>
+    <div class="choices" data-name="method">
+      <div class="choice on" data-v="store">店頭でお受け取り<small>北新地 別邸柘榴</small></div>
+      <div class="choice" data-v="cool">クール便（冷凍）<small>社用の方向け・送料別途</small></div>
+    </div>
+    <input type="hidden" name="method" value="store">
+
+    <label id="wishLabel">お受け取り日<span class="req">必須</span></label>
+    <select name="wish" id="wish"></select>
+
+    <div id="payBox">
+      <label>お支払い方法<span class="req">必須</span></label>
+      <div class="choices three" data-name="pay">
+        <div class="choice on" data-v="cash">店頭<small>現金</small></div>
+        <div class="choice" data-v="card">店頭<small>カード</small></div>
+        <div class="choice" data-v="transfer">事前<small>お振込み</small></div>
+      </div>
+      <input type="hidden" name="pay" value="cash">
+    </div>
+    <p id="coolPay" class="note hide">クール便は事前のお振込みでお願いしております。ご入金を確認してから発送いたします。</p>
+
+    <h2>お客様情報</h2>
+    <label>お名前<span class="req">必須</span></label>
+    <input name="name" autocomplete="name" required>
+    <label>お電話番号<span class="req">必須</span></label>
+    <input name="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="090-1234-5678" required>
+    <label>メールアドレス<span class="req">必須</span></label>
+    <input name="email" type="email" autocomplete="email" placeholder="確認メールをお送りします" required>
+
+    <div id="coolBox" class="hide">
+      <label>会社名</label>
+      <input name="company" autocomplete="organization">
+      <h2>お届け先</h2>
+      <label>郵便番号<span class="req">必須</span></label>
+      <input name="zip" inputmode="numeric" autocomplete="postal-code" placeholder="530-0002">
+      <label>都道府県<span class="req">必須</span></label>
+      <select name="pref" id="pref" onchange="update()"></select>
+      <label>市区町村・番地・建物名<span class="req">必須</span></label>
+      <input name="addr" autocomplete="address-line1">
+      <label>お届け先のお名前<span class="req">必須</span></label>
+      <input name="recipient">
+      <label>お届け先のお電話番号<span class="req">必須</span></label>
+      <input name="recipientTel" type="tel" inputmode="tel">
+    </div>
+
+    <label>ご要望など</label>
+    <textarea name="note" rows="3"></textarea>
+    <input class="hp" name="website" tabindex="-1" autocomplete="off">
+
+    <div class="sum">
+      <div class="row"><span>商品代</span><span id="sGoods">-</span></div>
+      <div class="row" id="sShipRow"><span>送料</span><span id="sShip">-</span></div>
+      <div class="row total"><span>合計（税込）</span><span id="sTotal">-</span></div>
+    </div>
+
+    <div id="error" class="error"></div>
+    <button id="btn" type="submit">予約する</button>
+    <p class="note">ご予約後、確認メールをお送りします。届かない場合はお電話でご確認ください。</p>
+  </form>
+
+  <div id="done" class="done hide">
+    <h2>ご予約ありがとうございます</h2>
+    <div>予約番号</div>
+    <div class="id" id="doneId"></div>
+    <p id="doneText"></p>
+  </div>
+
+  <div class="foot">奈良きみや 別邸柘榴（大阪・北新地）<br>TEL <a href="tel:0643973960" style="color:var(--gold)">06-4397-3960</a></div>
+</div>
+
+<script>
+var API = 'https://script.google.com/macros/s/AKfycbylctIe6yDCg6GYRhjPHW2rPXEJjsMRGMfT13yqI1-VnYpPe8tTKxOt47hS8wwJXg1C/exec';
+var S = null;
+var FAR = ['北海道','沖縄県'];
+function $(id){return document.getElementById(id)}
+function yen(n){return n.toLocaleString('ja-JP')+'円'}
+function opts(sel, list, fmt){sel.innerHTML=list.map(function(v){return '<option value="'+v+'">'+(fmt?fmt(v):v)+'</option>'}).join('')}
+function val(n){return document.querySelector('[name="'+n+'"]').value}
+
+document.querySelectorAll('.choices').forEach(function(g){
+  g.addEventListener('click',function(e){
+    var c=e.target.closest('.choice'); if(!c) return;
+    g.querySelectorAll('.choice').forEach(function(x){x.classList.remove('on')});
+    c.classList.add('on');
+    document.querySelector('input[name="'+g.dataset.name+'"]').value=c.dataset.v;
+    update();
+  });
+});
+
+function update(){
+  if(!S) return;
+  var cool = val('method')==='cool';
+  var keep = $('wish').value;
+  opts($('wish'), cool?S.coolDates:S.storeDates, function(d){var p=d.split('/');return p[0]+'月'+p[1]+'日'});
+  if ([].some.call($('wish').options,function(o){return o.value===keep})) $('wish').value=keep;
+  $('wishLabel').firstChild.textContent = cool?'お届け希望日':'お受け取り日';
+  $('coolBox').classList.toggle('hide',!cool);
+  $('payBox').classList.toggle('hide',cool);
+  $('coolPay').classList.toggle('hide',!cool);
+  ['zip','addr','recipient','recipientTel'].forEach(function(n){document.querySelector('[name="'+n+'"]').required=cool});
+  var sets = Number($('sets').value)||0, goods = sets*S.price, ship = 0;
+  if (cool && $('pref').value) ship = Math.ceil(sets/2)*(FAR.indexOf($('pref').value)>=0?2000:1200);
+  $('sGoods').textContent = yen(goods);
+  $('sShipRow').style.display = cool?'flex':'none';
+  $('sShip').textContent = cool?($('pref').value?yen(ship):'都道府県を選ぶと表示'):'';
+  $('sTotal').textContent = yen(goods+ship);
+}
+
+function send(e){
+  e.preventDefault();
+  $('error').textContent='';
+  var f = {};
+  new FormData($('form')).forEach(function(v,k){f[k]=v});
+  $('btn').disabled=true; $('btn').textContent='送信中…';
+  fetch(API,{method:'POST',body:JSON.stringify(f)})
+    .then(function(res){return res.json()})
+    .then(function(r){
+      if(!r.ok){ $('error').textContent=r.message; $('btn').disabled=false; $('btn').textContent='予約する'; return; }
+      $('form').classList.add('hide');
+      $('doneId').textContent=r.id;
+      var t = 'ご予約を承りました。確認メールをお送りしましたのでご確認ください。<br>合計 '+yen(r.total)+'（税込）／ お支払い：'+r.pay;
+      if (r.pay==='事前振込') t += '<br>お振込み先は確認メールに記載しています。';
+      $('doneText').innerHTML = t;
+      $('done').classList.remove('hide');
+      window.scrollTo(0,0);
+    })
+    .catch(function(){
+      $('error').textContent='送信できませんでした。通信環境をご確認のうえ、もう一度お試しいただくか、お電話でご予約ください。';
+      $('btn').disabled=false; $('btn').textContent='予約する';
+    });
+  return false;
+}
+
+fetch(API+'?action=status').then(function(res){return res.json()}).then(function(s){
+  S=s; $('loading').classList.add('hide');
+  if(!s.open){ $('closed').classList.remove('hide'); return; }
+  $('remain').textContent=s.remaining;
+  var n=[]; for(var i=1;i<=s.maxPerOrder;i++) n.push(i);
+  opts($('sets'), n, function(v){return v+'セット（'+v+'kg）'});
+  $('pref').innerHTML='<option value="">選択してください</option>'+s.prefs.map(function(p){return '<option>'+p+'</option>'}).join('');
+  $('form').classList.remove('hide');
+  update();
+}).catch(function(){
+  $('loading').innerHTML='読み込みに失敗しました。ページを再読み込みするか、お電話（06-4397-3960）でご予約ください。';
+});
+fetch(API+'?action=images').then(function(res){return res.json()}).then(function(im){
+  if(im.hero) $('heroImg').src=im.hero;
+  if(im.logo) $('logoImg').src=im.logo;
+}).catch(function(){});
+</script>
+</body>
+</html>
