@@ -84,8 +84,6 @@ button:disabled{opacity:.5}
   </div>
 
   <form id="form" class="hide" onsubmit="return send(event)">
-    <div class="remain">残り <b id="remain">-</b> セット</div>
-
     <h2>ご予約内容</h2>
     <label>セット数<span class="req">必須</span></label>
     <select name="sets" id="sets" onchange="update()"></select>
@@ -227,7 +225,6 @@ function send(e){
 fetch(API+'?action=status').then(function(res){return res.json()}).then(function(s){
   S=s; $('loading').classList.add('hide');
   if(!s.open){ $('closed').classList.remove('hide'); return; }
-  $('remain').textContent=s.remaining;
   var n=[]; for(var i=1;i<=s.maxPerOrder;i++) n.push(i);
   opts($('sets'), n, function(v){return v+'セット（'+v+'kg）'});
   $('pref').innerHTML='<option value="">選択してください</option>'+s.prefs.map(function(p){return '<option>'+p+'</option>'}).join('');
