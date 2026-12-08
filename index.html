@@ -90,7 +90,7 @@ button:disabled{opacity:.5}
     <div id="staffBox" class="hide staffbar">
       <div class="st">スタッフ入力モード</div>
       <label>スタッフコード<span class="req">必須</span></label>
-      <input id="staffKey" autocomplete="off" autocapitalize="characters" spellcheck="false">
+      <input id="staffKey" inputmode="numeric" pattern="[0-9]*" maxlength="4" autocomplete="off" spellcheck="false" placeholder="数字4桁">
       <label>受付経路<span class="req">必須</span></label>
       <select name="route"><option>店頭</option><option>電話</option><option>LINE</option><option>Instagram</option><option>その他</option></select>
     </div>
@@ -195,14 +195,13 @@ document.querySelectorAll('.choices').forEach(function(g){
 function update(){
   if(!S) return;
   var cool = val('method')==='cool';
-  if(cool && /^paid_/.test(val('pay'))){ document.querySelector('input[name="pay"]').value='cash'; document.querySelectorAll('[data-name="pay"] .choice').forEach(function(x){x.classList.toggle('on',x.dataset.v==='cash')}); }
   var keep = $('wish').value;
   opts($('wish'), cool?S.coolDates:(STAFF?S.storeDates.concat(['未定']):S.storeDates), function(d){if(d==='未定')return '未定（後日連絡）';var p=d.split('/');return p[0]+'月'+p[1]+'日'});
   if ([].some.call($('wish').options,function(o){return o.value===keep})) $('wish').value=keep;
   $('wishLabel').firstChild.textContent = cool?'お届け希望日':'お受け取り日';
   $('coolBox').classList.toggle('hide',!cool);
-  $('payBox').classList.toggle('hide',cool);
-  $('coolPay').classList.toggle('hide',!cool);
+  $('payBox').classList.toggle('hide',cool&&!STAFF);
+  $('coolPay').classList.toggle('hide',!cool||STAFF);
   ['zip','addr','recipient','recipientTel'].forEach(function(n){document.querySelector('[name="'+n+'"]').required=cool});
   var sets = Number($('sets').value)||0, goods = sets*S.price, ship = 0;
   if (cool && $('pref').value) ship = Math.ceil(sets/2)*(FAR.indexOf($('pref').value)>=0?2000:1200);
